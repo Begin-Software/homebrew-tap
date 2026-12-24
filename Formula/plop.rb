@@ -1,26 +1,26 @@
 class Plop < Formula
   desc "Put a file on the web. File hosting for AI coding agents."
   homepage "https://plop.so"
-  version "0.1.20261223213807"
+  version "0.1.20261224172726"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261223213807/plop-darwin-arm64"
-      sha256 "083dbd83553ae36576144706bc5ae790933de208704a3a20393118adba9f20ed"
+      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261224172726/plop-darwin-arm64"
+      sha256 "2cfa73fc156ea0f0ad6b1c6f1545c198461d6282d1697891912fd9b75fa8bca8"
     else
-      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261223213807/plop-darwin-x64"
-      sha256 "50184a6743d7fe738f6fcdb86f6cc24edd80eb5bc413c4b03c5b3eaad58af9d2"
+      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261224172726/plop-darwin-x64"
+      sha256 "9989d3bcc0a8209256a14dbaaeabdd7afd830d7c5ce60591c21f811801e528b7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261223213807/plop-linux-arm64"
-      sha256 "b1c0c1510b99f14937e4cec9b4c66444ad3e03f14fbcaa80408500708b59566e"
+      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261224172726/plop-linux-arm64"
+      sha256 "e6eb455180d36df099a416ab036e28c0658f9990304947b553401554356659cf"
     else
-      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261223213807/plop-linux-x64"
-      sha256 "0425f05c4b11c9ff2c75b66335fc5166a7c523e6784dfc5549853eb1b2f6a5c4"
+      url "https://github.com/Begin-Software/plop-cli/releases/download/v0.1.20261224172726/plop-linux-x64"
+      sha256 "f7ed4ba48109fef924e9ac4de51327e3d5da1899b943bd3e47e4dba31b45b8f1"
     end
   end
 
